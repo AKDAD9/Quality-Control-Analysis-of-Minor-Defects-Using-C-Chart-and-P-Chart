@@ -1,0 +1,1 @@
+# Quality-Control-Analysis-of-Minor-Defects-Using-C-Chart-and-P-Chart
